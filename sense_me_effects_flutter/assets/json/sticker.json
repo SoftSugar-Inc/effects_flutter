@@ -1,0 +1,17 @@
+[
+  {
+    "title": "2D",
+    "id": 0,
+    "assetsPath": "assets/local_sticker/2d"
+  },
+  {
+    "title": "3D",
+    "id": 1,
+    "assetsPath": "assets/local_sticker/3d"
+  },
+  {
+    "title": "最新",
+    "id": 2,
+    "assetsPath": "assets/local_sticker/new"
+  }
+]

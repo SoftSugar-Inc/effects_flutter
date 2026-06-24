@@ -1,0 +1,56 @@
+[
+  {
+    "title": "染发",
+    "id": 0,
+    "code": 401,
+    "assetsPath": "assets/local_makeup/hair"
+  },
+  {
+    "title": "口红",
+    "id": 1,
+    "code": 402,
+    "assetsPath": "assets/local_makeup/lip"
+  },
+  {
+    "title": "腮红",
+    "id": 2,
+    "code": 403,
+    "assetsPath": "assets/local_makeup/cheek"
+  },
+  {
+    "title": "修容",
+    "id": 3,
+    "code": 404,
+    "assetsPath": "assets/local_makeup/nose"
+  },
+  {
+    "title": "眉毛",
+    "id": 4,
+    "code": 405,
+    "assetsPath": "assets/local_makeup/eyebrow"
+  },
+  {
+    "title": "眼影",
+    "id": 5,
+    "code": 406,
+    "assetsPath": "assets/local_makeup/eyeshadow"
+  },
+  {
+    "title": "眼线",
+    "id": 6,
+    "code": 407,
+    "assetsPath": "assets/local_makeup/eyeline"
+  },
+  {
+    "title": "眼睫毛",
+    "id": 7,
+    "code": 408,
+    "assetsPath": "assets/local_makeup/eyelash"
+  },
+  {
+    "title": "美瞳",
+    "id": 8,
+    "code": 409,
+    "assetsPath": "assets/local_makeup/eyeball"
+  }
+]

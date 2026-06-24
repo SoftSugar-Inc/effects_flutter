@@ -1,0 +1,37 @@
+[
+  {
+    "title": "人物",
+    "id": 0,
+    "assetsPath": "assets/local_filter/people"
+  },
+  {
+    "title": "风景",
+    "id": 1,
+    "assetsPath": "assets/local_filter/scenery"
+  },
+  {
+    "title": "静物",
+    "id": 2,
+    "assetsPath": "assets/local_filter/still"
+  },
+  {
+    "title": "美食",
+    "id": 3,
+    "assetsPath": "assets/local_filter/food"
+  },
+  {
+    "title": "胶片",
+    "id": 4,
+    "assetsPath": "assets/local_filter/film"
+  },
+  {
+    "title": "复古",
+    "id": 5,
+    "assetsPath": "assets/local_filter/retro"
+  },
+  {
+    "title": "质感",
+    "id": 6,
+    "assetsPath": "assets/local_filter/texture"
+  }
+]

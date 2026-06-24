@@ -1,0 +1,862 @@
+[
+  {
+    "title": "基础美颜",
+    "id": 0,
+    "subIds": [
+      101,
+      102,
+      103
+    ],
+    "beauty_data": [
+      {
+        "name": "美白",
+        "id": 1010,
+        "code": 101,
+        "strength": 0,
+        "icon_nor": "assets/local_beauty/ic_whiten.png",
+        "icon_press": "assets/local_beauty/ic_whiten_press.png",
+        "subDataSources": [
+          {
+            "name": "亮白",
+            "id": 1011,
+            "code": 101,
+            "mode": 0,
+            "strength": 0,
+            "exclusive_group": "base_whiten_style",
+            "icon_nor": "assets/local_beauty/ic_whiten.png",
+            "icon_press": "assets/local_beauty/ic_whiten_press.png"
+          },
+          {
+            "name": "自然",
+            "id": 1012,
+            "code": 101,
+            "mode": 1,
+            "path": "assets/local_beauty/whiten_gif.zip",
+            "strength": 25,
+            "exclusive_group": "base_whiten_style",
+            "icon_nor": "assets/local_beauty/ic_whiten.png",
+            "icon_press": "assets/local_beauty/ic_whiten_press.png"
+          },
+          {
+            "name": "粉白",
+            "id": 1013,
+            "code": 101,
+            "mode": 1,
+            "path": "assets/local_beauty/whiten_pink.zip",
+            "strength": 0,
+            "exclusive_group": "base_whiten_style",
+            "icon_nor": "assets/local_beauty/ic_whiten.png",
+            "icon_press": "assets/local_beauty/ic_whiten_press.png"
+          },
+          {
+            "name": "美黑",
+            "id": 1014,
+            "code": 101,
+            "mode": 1,
+            "path": "assets/local_beauty/whiten_black.zip",
+            "strength": 0,
+            "exclusive_group": "base_whiten_style",
+            "icon_nor": "assets/local_beauty/ic_whiten.png",
+            "icon_press": "assets/local_beauty/ic_whiten_press.png"
+          },
+          {
+            "name": "原生",
+            "id": 1015,
+            "code": 101,
+            "mode": 2,
+            "beauty_param": 1.0,
+            "strength": 0,
+            "exclusive_group": "base_whiten_style",
+            "icon_nor": "assets/local_beauty/ic_whiten.png",
+            "icon_press": "assets/local_beauty/ic_whiten_press.png"
+          },
+          {
+            "name": "清透",
+            "id": 1016,
+            "code": 101,
+            "path": "assets/local_beauty/whiten4.zip",
+            "beauty_param": 1.0,
+            "strength": 0,
+            "exclusive_group": "base_whiten_style",
+            "icon_nor": "assets/local_beauty/ic_whiten.png",
+            "icon_press": "assets/local_beauty/ic_whiten_press.png"
+          }
+        ]
+      },
+      {
+        "name": "红润",
+        "id": 102,
+        "code": 102,
+        "icon_nor": "assets/local_beauty/ic_hongrun.png",
+        "icon_press": "assets/local_beauty/ic_hongrun_press.png"
+      },
+      {
+        "name": "全局",
+        "id": 1031,
+        "code": 103,
+        "mode": 1,
+        "strength": 0,
+        "exclusive_group": "base_smooth_mode",
+        "icon_nor": "assets/local_beauty/ic_mopi.png",
+        "icon_press": "assets/local_beauty/ic_mopi_press.png"
+      },
+      {
+        "name": "自然",
+        "id": 1032,
+        "code": 103,
+        "mode": 2,
+        "strength": 0,
+        "exclusive_group": "base_smooth_mode",
+        "icon_nor": "assets/local_beauty/ic_mopi.png",
+        "icon_press": "assets/local_beauty/ic_mopi_press.png"
+      },
+      {
+        "name": "经典",
+        "id": 1033,
+        "code": 103,
+        "mode": 3,
+        "strength": 0,
+        "exclusive_group": "base_smooth_mode",
+        "icon_nor": "assets/local_beauty/ic_mopi.png",
+        "icon_press": "assets/local_beauty/ic_mopi_press.png"
+      },
+      {
+        "name": "质感",
+        "id": 1034,
+        "code": 103,
+        "mode": 4,
+        "strength": 0,
+        "exclusive_group": "base_smooth_mode",
+        "icon_nor": "assets/local_beauty/ic_mopi.png",
+        "icon_press": "assets/local_beauty/ic_mopi_press.png"
+      }
+    ]
+  },
+  {
+    "title": "美形",
+    "id": 1,
+    "subIds": [
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "beauty_data": [
+      {
+        "name": "瘦脸",
+        "id": 201,
+        "code": 201,
+        "strength": 25,
+        "icon_nor": "assets/local_beauty/ic_shoulian.png",
+        "icon_press": "assets/local_beauty/ic_shoulian_press.png"
+      },
+      {
+        "name": "大眼",
+        "id": 202,
+        "code": 202,
+        "strength": 50,
+        "icon_nor": "assets/local_beauty/ic_dayan.png",
+        "icon_press": "assets/local_beauty/ic_dayan_press.png"
+      },
+      {
+        "name": "小脸",
+        "id": 203,
+        "code": 203,
+        "icon_nor": "assets/local_beauty/ic_xiaolian.png",
+        "icon_press": "assets/local_beauty/ic_xiaolian_press.png"
+      },
+      {
+        "name": "窄脸",
+        "id": 204,
+        "code": 204,
+        "strength": 5,
+        "icon_nor": "assets/local_beauty/ic_zhailian.png",
+        "icon_press": "assets/local_beauty/ic_zhailian_press.png"
+      },
+      {
+        "name": "圆眼",
+        "id": 205,
+        "code": 205,
+        "strength": 10,
+        "icon_nor": "assets/local_beauty/ic_yuanyan.png",
+        "icon_press": "assets/local_beauty/ic_yuanyan_press.png"
+      }
+    ]
+  },
+  {
+    "title": "微整形",
+    "id": 2,
+    "subIds": [
+      324,
+      323,
+      322,
+      321,
+      339,
+      340,
+      301,
+      325,
+      302,
+      334,
+      335,
+      303,
+      304,
+      320,
+      305,
+      306,
+      307,
+      308,
+      337,
+      336,
+      309,
+      310,
+      330,
+      329,
+      311,
+      312,
+      313,
+      314,
+      338,
+      315,
+      316,
+      317,
+      318,
+      319,
+      327,
+      328,
+      326,
+      331,
+      333,
+      332
+    ],
+    "beauty_data": [
+      {
+        "name": "自然",
+        "id": 324,
+        "code": 324,
+        "exclusive_group": "micro_plastic_face_shape",
+        "icon_nor": "assets/local_beauty/ic_wzh_ziran.png",
+        "icon_press": "assets/local_beauty/ic_wzh_ziran_press.png"
+      },
+      {
+        "name": "女神",
+        "id": 323,
+        "code": 323,
+        "exclusive_group": "micro_plastic_face_shape",
+        "icon_nor": "assets/local_beauty/ic_wzh_nvshen.png",
+        "icon_press": "assets/local_beauty/ic_wzh_nvshen_press.png"
+      },
+      {
+        "name": "长脸",
+        "id": 322,
+        "code": 322,
+        "strength": 20,
+        "exclusive_group": "micro_plastic_face_shape",
+        "icon_nor": "assets/local_beauty/ic_wzh_changlian.png",
+        "icon_press": "assets/local_beauty/ic_wzh_changlian_press.png"
+      },
+      {
+        "name": "圆脸",
+        "id": 321,
+        "code": 321,
+        "exclusive_group": "micro_plastic_face_shape",
+        "icon_nor": "assets/local_beauty/ic_wzh_yuanlian.png",
+        "icon_press": "assets/local_beauty/ic_wzh_yuanlian_press.png"
+      },
+      {
+        "name": "长方脸",
+        "id": 339,
+        "code": 339,
+        "exclusive_group": "micro_plastic_face_shape",
+        "icon_nor": "assets/local_beauty/ic_changfanglian.png",
+        "icon_press": "assets/local_beauty/ic_changfanglian_press.png"
+      },
+      {
+        "name": "方脸",
+        "id": 340,
+        "code": 340,
+        "exclusive_group": "micro_plastic_face_shape",
+        "icon_nor": "assets/local_beauty/ic_fanglian.png",
+        "icon_press": "assets/local_beauty/ic_fanglian_press.png"
+      },
+      {
+        "name": "小头",
+        "id": 301,
+        "code": 301,
+        "icon_nor": "assets/local_beauty/ic_xiaotou.png",
+        "icon_press": "assets/local_beauty/ic_xiaotou_press.png"
+      },
+      {
+        "name": "小头2",
+        "id": 325,
+        "code": 325,
+        "icon_nor": "assets/local_beauty/ic_xiaotou2.png",
+        "icon_press": "assets/local_beauty/ic_xiaotou2_press.png"
+      },
+      {
+        "name": "瘦脸型",
+        "id": 302,
+        "code": 302,
+        "icon_nor": "assets/local_beauty/ic_shoulianxing.png",
+        "icon_press": "assets/local_beauty/ic_shoulianxing_press.png"
+      },
+      {
+        "name": "V下巴",
+        "id": 334,
+        "code": 334,
+        "icon_nor": "assets/local_beauty/ic_vxiaba.png",
+        "icon_press": "assets/local_beauty/ic_vxiaba_press.png"
+      },
+      {
+        "name": "V脸",
+        "id": 335,
+        "code": 335,
+        "icon_nor": "assets/local_beauty/ic_vlian.png",
+        "icon_press": "assets/local_beauty/ic_vlian_press.png"
+      },
+      {
+        "name": "下巴",
+        "id": 303,
+        "code": 303,
+        "strength": -15,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_xiaba.png",
+        "icon_press": "assets/local_beauty/ic_xiaba_press.png"
+      },
+      {
+        "name": "额头",
+        "id": 304,
+        "code": 304,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_etou.png",
+        "icon_press": "assets/local_beauty/ic_etou_press.png"
+      },
+      {
+        "name": "瘦下颔",
+        "id": 320,
+        "code": 320,
+        "strength": 15,
+        "icon_nor": "assets/local_beauty/ic_shouxiahan.png",
+        "icon_press": "assets/local_beauty/ic_shouxiahan_press.png"
+      },
+      {
+        "name": "苹果肌",
+        "id": 305,
+        "code": 305,
+        "icon_nor": "assets/local_beauty/ic_wzh_pingguoji.png",
+        "icon_press": "assets/local_beauty/ic_wzh_pingguoji_press.png"
+      },
+      {
+        "name": "瘦鼻翼",
+        "id": 306,
+        "code": 306,
+        "icon_nor": "assets/local_beauty/ic_shoubiyi.png",
+        "icon_press": "assets/local_beauty/ic_shoubiyi_press.png"
+      },
+      {
+        "name": "长鼻",
+        "id": 307,
+        "code": 307,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_changbi.png",
+        "icon_press": "assets/local_beauty/ic_changbi_press.png"
+      },
+      {
+        "name": "侧脸隆鼻",
+        "id": 308,
+        "code": 308,
+        "icon_nor": "assets/local_beauty/ic_celianlongbi.png",
+        "icon_press": "assets/local_beauty/ic_celianlongbi_press.png"
+      },
+      {
+        "name": "鼻梁",
+        "id": 337,
+        "code": 337,
+        "icon_nor": "assets/local_beauty/ic_biliang.png",
+        "icon_press": "assets/local_beauty/ic_biliang_press.png"
+      },
+      {
+        "name": "鼻头",
+        "id": 336,
+        "code": 336,
+        "icon_nor": "assets/local_beauty/ic_bitou.png",
+        "icon_press": "assets/local_beauty/ic_bitou_press.png"
+      },
+      {
+        "name": "嘴型",
+        "id": 309,
+        "code": 309,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_zuixing.png",
+        "icon_press": "assets/local_beauty/ic_zuixing_press.png"
+      },
+      {
+        "name": "缩人中",
+        "id": 310,
+        "code": 310,
+        "strength": 20,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_suorenzhong.png",
+        "icon_press": "assets/local_beauty/ic_suorenzhong_press.png"
+      },
+      {
+        "name": "嘴巴宽度",
+        "id": 330,
+        "code": 330,
+        "icon_nor": "assets/local_beauty/ic_zuibakuandu2.png",
+        "icon_press": "assets/local_beauty/ic_zuibakuandu2_press.png",
+        "slider_start_center": true
+      },
+      {
+        "name": "丰唇",
+        "id": 329,
+        "code": 329,
+        "icon_nor": "assets/local_beauty/ic_fengchun.png",
+        "icon_press": "assets/local_beauty/ic_fengchun_press.png",
+        "slider_start_center": true
+      },
+      {
+        "name": "眼距",
+        "id": 311,
+        "code": 311,
+        "strength": -20,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_yanju.png",
+        "icon_press": "assets/local_beauty/ic_yanju_press.png"
+      },
+      {
+        "name": "眼睛角度",
+        "id": 312,
+        "code": 312,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_wzh_yanjingjiaodu.png",
+        "icon_press": "assets/local_beauty/ic_wzh_yanjingjiaodu_press.png"
+      },
+      {
+        "name": "开眼角",
+        "id": 313,
+        "code": 313,
+        "icon_nor": "assets/local_beauty/ic_kaiyanjiao.png",
+        "icon_press": "assets/local_beauty/ic_kaiyanjiao_press.png"
+      },
+      {
+        "name": "亮眼",
+        "id": 314,
+        "code": 314,
+        "strength": 25,
+        "icon_nor": "assets/local_beauty/ic_liangyan.png",
+        "icon_press": "assets/local_beauty/ic_liangyan_press.png"
+      },
+      {
+        "name": "瞳孔大小",
+        "id": 338,
+        "code": 338,
+        "icon_nor": "assets/local_beauty/ic_tongkongdaxiao.png",
+        "icon_press": "assets/local_beauty/ic_tongkongdaxiao_press.png"
+      },
+      {
+        "name": "祛黑眼圈",
+        "id": 315,
+        "code": 315,
+        "strength": 69,
+        "icon_nor": "assets/local_beauty/ic_quheiyanquan.png",
+        "icon_press": "assets/local_beauty/ic_quheiyanquan_press.png"
+      },
+      {
+        "name": "祛法令纹",
+        "id": 316,
+        "code": 316,
+        "strength": 60,
+        "icon_nor": "assets/local_beauty/ic_qufalingwen.png",
+        "icon_press": "assets/local_beauty/ic_qufalingwen_press.png"
+      },
+      {
+        "name": "白牙",
+        "id": 317,
+        "code": 317,
+        "strength": 20,
+        "icon_nor": "assets/local_beauty/ic_baiya.png",
+        "icon_press": "assets/local_beauty/ic_baiya_press.png"
+      },
+      {
+        "name": "瘦颧骨",
+        "id": 318,
+        "code": 318,
+        "strength": 15,
+        "icon_nor": "assets/local_beauty/ic_shouquangu.png",
+        "icon_press": "assets/local_beauty/ic_shouquangu_press.png"
+      },
+      {
+        "name": "开外眼角",
+        "id": 319,
+        "code": 319,
+        "icon_nor": "assets/local_beauty/ic_kaiwaiyanjiao.png",
+        "icon_press": "assets/local_beauty/ic_kaiwaiyanjiao_press.png"
+      },
+      {
+        "name": "微笑嘴角",
+        "id": 327,
+        "code": 327,
+        "icon_nor": "assets/local_beauty/ic_weixiaozuijiao.png",
+        "icon_press": "assets/local_beauty/ic_weixiaozuijiao_press.png"
+      },
+      {
+        "name": "发际线",
+        "id": 328,
+        "code": 328,
+        "icon_nor": "assets/local_beauty/ic_fajixian.png",
+        "icon_press": "assets/local_beauty/ic_fajixian_press.png"
+      },
+      {
+        "name": "眼睛上下移",
+        "id": 326,
+        "code": 326,
+        "icon_nor": "assets/local_beauty/ic_yanjingshangxia.png",
+        "icon_press": "assets/local_beauty/ic_yanjingshangxia_press.png"
+      },
+      {
+        "name": "眉毛高低",
+        "id": 331,
+        "code": 331,
+        "icon_nor": "assets/local_beauty/ic_meimaogaodi.png",
+        "icon_press": "assets/local_beauty/ic_meimaogaodi_press.png",
+        "slider_start_center": true
+      },
+      {
+        "name": "眉间距",
+        "id": 333,
+        "code": 333,
+        "icon_nor": "assets/local_beauty/ic_meijianju.png",
+        "icon_press": "assets/local_beauty/ic_meijianju_press.png",
+        "slider_start_center": true
+      },
+      {
+        "name": "眉毛粗细",
+        "id": 332,
+        "code": 332,
+        "icon_nor": "assets/local_beauty/ic_meimaocuxi.png",
+        "icon_press": "assets/local_beauty/ic_meimaocuxi_press.png",
+        "slider_start_center": true
+      }
+    ]
+  },
+  {
+    "title": "3D微整形",
+    "id": 3,
+    "subIds": [
+      "mouthScale",
+      "mouthHeight",
+      "mouthWidth",
+      "mouthDepth",
+      "lipThin",
+      "Beeplips",
+      "Smilinglips",
+      "noseDepth",
+      "noseRidgeUpper",
+      "noseRidgeCurve",
+      "nostrilWidth",
+      "eyeOuterWidth",
+      "eyeDepth",
+      "eyeLowerDepth",
+      "eyeAngle",
+      "eyeOuterWidth",
+      "Innercorner",
+      "Cheekbone",
+      "Forehead",
+      "Nasolabial",
+      "Tearditch",
+      "Browbone",
+      "Raiseeyebrows",
+      "Temple",
+      "Foreheadtwo"
+    ],
+    "beauty_data": [
+      {
+        "name": "嘴巴比例",
+        "mapping_defn": "mouthScale",
+        "slider_start_center": true,
+        "id": 80115,
+        "code": 80115,
+        "icon_nor": "assets/local_beauty/ic_zuibabili.png",
+        "icon_press": "assets/local_beauty/ic_zuibabili_press.png"
+      },
+      {
+        "name": "嘴巴高度",
+        "mapping_defn": "mouthHeight",
+        "slider_start_center": true,
+        "id": 80116,
+        "code": 80116,
+        "icon_nor": "assets/local_beauty/ic_zuibagaodu.png",
+        "icon_press": "assets/local_beauty/ic_zuibagaodu_press.png"
+      },
+      {
+        "name": "嘴巴宽度",
+        "mapping_defn": "mouthWidth",
+        "slider_start_center": true,
+        "id": 80117,
+        "code": 80117,
+        "icon_nor": "assets/local_beauty/ic_zuibakuandu.png",
+        "icon_press": "assets/local_beauty/ic_zuibakuandu_press.png"
+      },
+      {
+        "name": "嘴巴深度",
+        "mapping_defn": "mouthDepth",
+        "slider_start_center": true,
+        "id": 80118,
+        "code": 80118,
+        "icon_nor": "assets/local_beauty/ic_zuibashendu.png",
+        "icon_press": "assets/local_beauty/ic_zuibashendu_press.png"
+      },
+      {
+        "name": "嘴巴厚度",
+        "mapping_defn": "lipThin",
+        "slider_start_center": true,
+        "id": 80119,
+        "code": 80119,
+        "icon_nor": "assets/local_beauty/ic_zuibahoudu.png",
+        "icon_press": "assets/local_beauty/ic_zuibahoudu_press.png"
+      },
+      {
+        "name": "嘟嘟唇",
+        "mapping_defn": "Beeplips",
+        "id": 80126,
+        "code": 80126,
+        "icon_nor": "assets/local_beauty/ic_duduchun.png",
+        "icon_press": "assets/local_beauty/ic_duduchun_press.png"
+      },
+      {
+        "name": "微笑唇",
+        "mapping_defn": "Smilinglips",
+        "id": 80127,
+        "code": 80127,
+        "icon_nor": "assets/local_beauty/ic_weixiaochun.png",
+        "icon_press": "assets/local_beauty/ic_weixiaochun_press.png"
+      },
+      {
+        "name": "鼻高",
+        "mapping_defn": "noseDepth",
+        "id": 80110,
+        "code": 80110,
+        "slider_start_center": true,
+        "icon_nor": "assets/local_beauty/ic_bigao.png",
+        "icon_press": "assets/local_beauty/ic_bigao_press.png"
+      },
+      {
+        "name": "鼻根",
+        "mapping_defn": "noseRidgeUpper",
+        "slider_start_center": true,
+        "id": 80111,
+        "code": 80111,
+        "icon_nor": "assets/local_beauty/ic_bigen.png",
+        "icon_press": "assets/local_beauty/ic_bigen_press.png"
+      },
+      {
+        "name": "鼻子驼峰",
+        "mapping_defn": "noseRidgeCurve",
+        "slider_start_center": true,
+        "id": 80112,
+        "code": 80112,
+        "icon_nor": "assets/local_beauty/ic_bizituofeng.png",
+        "icon_press": "assets/local_beauty/ic_bizituofeng_press.png"
+      },
+      {
+        "name": "鼻翼",
+        "mapping_defn": "nostrilWidth",
+        "slider_start_center": true,
+        "id": 80114,
+        "code": 80114,
+        "icon_nor": "assets/local_beauty/ic_biyi.png",
+        "icon_press": "assets/local_beauty/ic_biyi_press.png"
+      },
+      {
+        "name": "外眼角",
+        "mapping_defn": "eyeOuterWidth",
+        "slider_start_center": true,
+        "id": 80103,
+        "code": 80103,
+        "icon_nor": "assets/local_beauty/ic_3d_waiyanjiao.png",
+        "icon_press": "assets/local_beauty/ic_3d_waiyanjiao_press.png"
+      },
+      {
+        "name": "眼睛深浅",
+        "mapping_defn": "eyeDepth",
+        "slider_start_center": true,
+        "id": 80104,
+        "code": 80104,
+        "icon_nor": "assets/local_beauty/ic_yanjingshenqian.png",
+        "icon_press": "assets/local_beauty/ic_yanjingshenqian_press.png"
+      },
+      {
+        "name": "卧蚕深浅",
+        "mapping_defn": "eyeLowerDepth",
+        "slider_start_center": true,
+        "id": 80105,
+        "code": 80105,
+        "icon_nor": "assets/local_beauty/ic_wocanshenqian.png",
+        "icon_press": "assets/local_beauty/ic_wocanshenqian_press.png"
+      },
+      {
+        "name": "眼睛角度",
+        "mapping_defn": "eyeAngle",
+        "slider_start_center": true,
+        "id": 80106,
+        "code": 80106,
+        "icon_nor": "assets/local_beauty/ic_yanjingjiaodu.png",
+        "icon_press": "assets/local_beauty/ic_yanjingjiaodu_press.png"
+      },
+      {
+        "name": "外眼尾",
+        "mapping_defn": "Outereyetail",
+        "id": 80150,
+        "code": 80150,
+        "icon_nor": "assets/local_beauty/ic_waiyanwei.png",
+        "icon_press": "assets/local_beauty/ic_waiyanwei_press.png"
+      },
+      {
+        "name": "内眼角尖",
+        "mapping_defn": "Innercorner",
+        "id": 80151,
+        "code": 80151,
+        "icon_nor": "assets/local_beauty/ic_neiyanjiaojian.png",
+        "icon_press": "assets/local_beauty/ic_neiyanjiaojian_press.png"
+      },
+      {
+        "name": "苹果肌",
+        "mapping_defn": "Cheekbone",
+        "id": 80500,
+        "code": 80500,
+        "icon_nor": "assets/local_beauty/ic_pingguoji.png",
+        "icon_press": "assets/local_beauty/ic_pingguoji_press.png"
+      },
+      {
+        "name": "额头",
+        "mapping_defn": "Forehead",
+        "id": 80501,
+        "code": 80501,
+        "icon_nor": "assets/local_beauty/ic_3d_etou.png",
+        "icon_press": "assets/local_beauty/ic_3d_etou_press.png"
+      },
+      {
+        "name": "法令纹",
+        "mapping_defn": "Nasolabial",
+        "id": 80502,
+        "code": 80502,
+        "icon_nor": "assets/local_beauty/ic_falingwen.png",
+        "icon_press": "assets/local_beauty/ic_falingwen_press.png"
+      },
+      {
+        "name": "泪沟",
+        "mapping_defn": "Tearditch",
+        "id": 80503,
+        "code": 80503,
+        "icon_nor": "assets/local_beauty/ic_leigou.png",
+        "icon_press": "assets/local_beauty/ic_leigou_press.png"
+      },
+      {
+        "name": "眉骨",
+        "mapping_defn": "Browbone",
+        "id": 80504,
+        "code": 80504,
+        "icon_nor": "assets/local_beauty/ic_meigu.png",
+        "icon_press": "assets/local_beauty/ic_meigu_press.png"
+      },
+      {
+        "name": "挑眉",
+        "mapping_defn": "Raiseeyebrows",
+        "id": 80505,
+        "code": 80505,
+        "icon_nor": "assets/local_beauty/ic_tiaomei.png",
+        "icon_press": "assets/local_beauty/ic_tiaomei_press.png"
+      },
+      {
+        "name": "太阳穴",
+        "mapping_defn": "Temple",
+        "id": 80506,
+        "code": 80506,
+        "icon_nor": "assets/local_beauty/ic_taiyangxue.png",
+        "icon_press": "assets/local_beauty/ic_taiyangxue_press.png"
+      },
+      {
+        "name": "侧额头",
+        "mapping_defn": "Foreheadtwo",
+        "id": 80507,
+        "code": 80507,
+        "icon_nor": "assets/local_beauty/ic_ceetou.png",
+        "icon_press": "assets/local_beauty/ic_ceetou_press.png"
+      }
+    ]
+  },
+  {
+    "title": "调整",
+    "id": 4,
+    "subIds": [
+      601,
+      602,
+      603,
+      604,
+      606
+    ],
+    "beauty_data": [
+      {
+        "name": "对比度",
+        "id": 601,
+        "code": 601,
+        "icon_nor": "assets/local_beauty/ic_duibi.png",
+        "icon_press": "assets/local_beauty/ic_duibi_press.png"
+      },
+      {
+        "name": "饱和度",
+        "id": 602,
+        "code": 602,
+        "icon_nor": "assets/local_beauty/ic_baohe.png",
+        "icon_press": "assets/local_beauty/ic_baohe_press.png"
+      },
+      {
+        "name": "锐化",
+        "id": 603,
+        "code": 603,
+        "strength": 50,
+        "icon_nor": "assets/local_beauty/ic_ruihua.png",
+        "icon_press": "assets/local_beauty/ic_ruihua_press.png"
+      },
+      {
+        "name": "清晰度",
+        "id": 604,
+        "code": 604,
+        "strength": 20,
+        "icon_nor": "assets/local_beauty/ic_qingxi.png",
+        "icon_press": "assets/local_beauty/ic_qingxi_press.png"
+      },
+      {
+        "name": "去噪",
+        "id": 606,
+        "code": 606,
+        "icon_nor": "assets/local_beauty/ic_quzao.png",
+        "icon_press": "assets/local_beauty/ic_quzao_press.png"
+      }
+    ]
+  },
+  {
+    "title": "背景虚化",
+    "id": 5,
+    "subIds": [
+      605
+    ],
+    "beauty_data": [
+      {
+        "name": "背景虚化1",
+        "id": 6051,
+        "code": 605,
+        "icon_nor": "assets/local_beauty/ic_xuhua.png",
+        "icon_press": "assets/local_beauty/ic_xuhua_press.png"
+      },
+      {
+        "name": "背景虚化2",
+        "id": 6052,
+        "code": 605,
+        "icon_nor": "assets/local_beauty/ic_xuhua.png",
+        "icon_press": "assets/local_beauty/ic_xuhua_press.png"
+      }
+    ]
+  }
+]

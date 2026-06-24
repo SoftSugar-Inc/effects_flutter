@@ -1,0 +1,65 @@
+group 'com.example.opengl_plg'
+version '1.0'
+
+def stMobileAar = file('libs/STMobileJNI-v9.9.0-release.aar')
+def stMobileAarExtractDir = "${buildDir}/intermediates/stmobilejni"
+
+buildscript {
+    repositories {
+        google()
+        jcenter()
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.1.0'
+    }
+}
+
+rootProject.allprojects {
+    repositories {
+        google()
+        jcenter()
+    }
+}
+
+apply plugin: 'com.android.library'
+
+tasks.register('extractStMobileAar', Copy) {
+    from(zipTree(stMobileAar))
+    into(stMobileAarExtractDir)
+}
+
+android {
+    namespace 'com.example.opengl_plg'
+    compileSdkVersion 36
+    ndkVersion '27.1.12297006'
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    defaultConfig {
+        minSdkVersion 21
+
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
+    }
+
+    sourceSets {
+        main {
+            assets.srcDirs += ["${stMobileAarExtractDir}/assets"]
+            jniLibs.srcDirs += ["${stMobileAarExtractDir}/jni"]
+        }
+    }
+}
+
+tasks.named('preBuild').configure {
+    dependsOn(tasks.named('extractStMobileAar'))
+}
+
+dependencies {
+    implementation files("${stMobileAarExtractDir}/classes.jar")
+    implementation 'com.blankj:utilcodex:1.31.0'
+}
